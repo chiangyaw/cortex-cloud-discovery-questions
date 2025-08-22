@@ -3,16 +3,17 @@
 This is a general guideline to help partners/customers to run through a discovery, to determine whether a customer has a need for Cortex Cloud, or whether there is any particular pain point that Cortex Cloud can help customer to solve.
 
 ## License Sizing Discovery
-1. What are the Cloud Service Providers (CSP) currently in use? (AWS, Azure, GCP, OCI)
-2. How many VMs in the cloud environment that are not running containers? 
-3. How many VMs in the cloud environment that are running containers (AWS EKS, Azure AKS, etc, count by worker nodes)? 
-4. How many Containers as a Service are running in the cloud environment (AWS Fargate, etc, count by service)? 
-5. How many serverless functions in the cloud environment (AWS Lambda, Azure Functions, etc)? 
-6. How many container images are stored in the registry (AWS ECR, Azure Container Registry, Google Artifact Registry, etc)? 
-7. How many storage buckets in the cloud (AWS S3, Azure Blob Storage, Google Storage Bucket, etc)? 
-8. How many managed cloud databases in the cloud environment (AWS RDS, DynamoDB, Aurora)? 
-9. How many developers (git committers) that you have in your environment?
-10. Is there any expectation on growth over the next few years? (multi-year contract)
+1. What are the key capabilities that are required? (Posture Security, Runtime Security, AppSec)
+2. What are the Cloud Service Providers (CSP) currently in use? (AWS, Azure, GCP, OCI)
+3. How many VMs in the cloud environment that are not running containers? 
+4. How many VMs in the cloud environment that are running containers (AWS EKS, Azure AKS, etc, count by worker nodes)? 
+5. How many Containers as a Service are running in the cloud environment (AWS Fargate, etc, count by service)? 
+6. How many serverless functions in the cloud environment (AWS Lambda, Azure Functions, etc)? 
+7. How many container images are stored in the registry (AWS ECR, Azure Container Registry, Google Artifact Registry, etc)? 
+8. How many storage buckets in the cloud (AWS S3, Azure Blob Storage, Google Storage Bucket, etc)? 
+9. How many managed cloud databases in the cloud environment (AWS RDS, DynamoDB, Aurora)? 
+10. How many developers (git committers) that you have in your environment?
+11. Is there any expectation on growth over the next few years? (multi-year contract)
 
 ## Business & Cloud Discovery
 1. How much of your business is currently running in the cloud (IaaS, PaaS, SaaS) and what drives your cloud usage?
